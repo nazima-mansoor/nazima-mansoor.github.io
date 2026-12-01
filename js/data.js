@@ -20,8 +20,8 @@ window.PORTFOLIO = {
     availability: "Open to remote Android roles",
     intro: "For **10+ years** I've built native Android apps in Kotlin and Java. Today I build the apps that **control the device itself**: parental control, classrooms, kiosks and digital signage on managed fleets.",
     email: "mansoor.nazima20@gmail.com",
-    linkedin: "https://www.linkedin.com/in/nazima-m-a665b7b5",
-    linkedinLabel: "linkedin.com/in/nazima-m-a665b7b5",
+    linkedin: "https://www.linkedin.com/in/nazima-mansuri/",
+    linkedinLabel: "linkedin.com/in/nazima-mansuri",
     github: "",            // e.g. "https://github.com/nazima-mansoor" (leave empty to hide)
     contactText: "I'm looking for a remote Android role, especially in EMM, MDM or enterprise mobility. Email is the best way to reach me."
   },
